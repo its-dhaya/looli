@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "719709239349",
+    "project_id": "looli-f51e2",
+    "storage_bucket": "looli-f51e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719709239349:android:3198a30d16ad7d1377997c",
+        "android_client_info": {
+          "package_name": "com.example.looli"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "719709239349-u5qkjjfpnaqm19ahounh315hlicbu1kn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.looli",
+            "certificate_hash": "63a06d84ab494dd2d255494069d9f8b49f62791f"
+          }
+        },
+        {
+          "client_id": "719709239349-jv0uh0i63jht5aajl91smlgt4b4r737f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxK_QaByUVAxqOP96Rtrc5HhFIcDwCWiE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "719709239349-jv0uh0i63jht5aajl91smlgt4b4r737f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
